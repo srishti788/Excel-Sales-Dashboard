@@ -30,3 +30,4 @@ An interactive Excel dashboard built to analyze sales performance across regions
 ## Files
 - Excel Dashboard.xlsx
 - dashboard.png
+https://github.com/srishti788/Excel-Sales-Dashboard/blob/main/Sales%20Dashboard.png
